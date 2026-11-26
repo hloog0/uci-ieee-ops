@@ -12,7 +12,7 @@ Projects follow the schematics and specs published on the [OPS program site](htt
 |---|---------|-------|--------|-----------|
 | 1 | [LED There Be Light](01-led-there-be-light/) | Basic circuits, perfboard soldering | Complete | Oct 2026 |
 | 2 | [555 Piano](02-555-piano/) | 555 timer IC, breadboarding, PCB soldering | Complete | Nov 3, 2026 |
-| 3 | RGB LED Wizard | Microcontrollers (ESP32) | Not started | |
+| 3 | [RGB LED Wizard](03-rgb-led-wizard/) | Microcontrollers (ESP32) | In progress | |
 | 4 | Arduino Radar | Embedded C/C++ | Not started | |
 | 5 | iPoduino v2 | Communication protocols | Not started | |
 | 6 | Wireless Weather Station | Communication protocols, Wi-Fi | Not started | |
